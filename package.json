@@ -1,0 +1,16 @@
+{
+  "name": "jjj",
+  "version": "0.1.0",
+  "module": "src/main.ts",
+  "type": "module",
+  "bin": {
+    "jjj": "src/main.ts"
+  },
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}
